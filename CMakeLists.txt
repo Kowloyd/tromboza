@@ -25,6 +25,9 @@ set_target_properties(monolith_supersaw PROPERTIES POSITION_INDEPENDENT_CODE ON 
 enable_testing()
 add_executable(rig_test Tests/rig_test.cpp)
 target_link_libraries(rig_test PRIVATE monolith_supersaw)
+if(MSVC)      # the test keeps many whole instruments on the stack; Windows gives 1 MB by default
+    target_link_options(rig_test PRIVATE /STACK:16777216)
+endif()
 add_test(NAME rig COMMAND rig_test)
 add_executable(engine_test Tests/engine_test.cpp)
 add_test(NAME engine COMMAND engine_test)
