@@ -1,0 +1,29 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Linux packages
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libjack-jackd2-dev libfreetype-dev libfontconfig1-dev libx11-dev libxcomposite-dev libxcursor-dev libxext-dev libxinerama-dev libxrandr-dev libxrender-dev libxi-dev libegl-dev libglu1-mesa-dev mesa-common-dev
+      - run: cmake -B build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build --config Release --parallel 3
+      - run: ctest --test-dir build -C Release --output-on-failure
+      - name: Collect plugins
+        shell: bash
+        run: |
+          mkdir dist
+          for d in VST3 AU Standalone; do if [ -d "build/Tromboza_artefacts/Release/$d" ]; then cp -R "build/Tromboza_artefacts/Release/$d" dist/; fi; done
+          tar -czf Tromboza-${{ runner.os }}.tar.gz -C dist .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tromboza-${{ runner.os }}
+          path: Tromboza-${{ runner.os }}.tar.gz
