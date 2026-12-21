@@ -6,9 +6,9 @@ Zvuk se računa u realnom vremenu. Nema semplova.
 ## Kako dobiti plugin
 
 ### Bez instaliranja alata (GitHub)
-1. Napravi repozitorijum na GitHubu i ubaci cijeli ovaj folder, uključujući `.github`.
-2. Otvori karticu **Actions** i sačekaj da se build završi.
-3. Preuzmi `Tromboza-Windows`, `Tromboza-macOS` ili `Tromboza-Linux`.
+Build se ne pokreće sam, nego samo ručno:
+1. Na GitHubu otvori **Actions**, izaberi **build**, pa **Run workflow**.
+2. Kad se završi, otvori taj build i na dnu preuzmi `Tromboza-Windows`, `Tromboza-macOS` ili `Tromboza-Linux`.
 
 ### Na svom računaru
 Treba ti CMake 3.22+, Git i kompajler: Visual Studio sa C++ paketom (Windows), Xcode (macOS) ili g++ (Linux).
