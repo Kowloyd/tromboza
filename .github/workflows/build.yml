@@ -1,11 +1,18 @@
 name: build
-on: workflow_dispatch      # only by hand: Actions > build > Run workflow
+on:
+  workflow_dispatch:         # only by hand: Actions > build > Run workflow
+    inputs:
+      os:
+        description: Which system to build
+        type: choice
+        default: all
+        options: [all, windows-latest, macos-latest, ubuntu-22.04]
 jobs:
   build:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest, ubuntu-22.04]
+        os: ${{ fromJSON(inputs.os == 'all' && '["windows-latest","macos-latest","ubuntu-22.04"]' || format('["{0}"]', inputs.os)) }}
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

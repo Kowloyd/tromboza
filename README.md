@@ -7,7 +7,7 @@ Zvuk se računa u realnom vremenu. Nema semplova.
 
 ### Bez instaliranja alata (GitHub)
 Build se ne pokreće sam, nego samo ručno:
-1. Na GitHubu otvori **Actions**, izaberi **build**, pa **Run workflow**.
+1. Na GitHubu otvori **Actions**, izaberi **build**, pa **Run workflow**. U polju *Which system to build* izaberi sistem ili *all* za sve.
 2. Kad se završi, otvori taj build i na dnu preuzmi `Tromboza-Windows`, `Tromboza-macOS` ili `Tromboza-Linux`.
 
 ### Na svom računaru
