@@ -67,6 +67,20 @@ Redoslijed: distorzija po sloju, prostorija (Room), Grains, Tape, Wow, Stutter, 
 - **Tape:** unazad ili pola brzine, i *Wow* za istrošenu traku.
 - Vremena su u milisekundama i ne prate tempo projekta.
 
+## Fabrički preseti
+- **Trombon:** Init Tenor, Alto Classical, Orchestral Tenor, Jazz Lead, Smooth Ballad, Funk Bass Bone, Contrabass Doom, Harmon Wah, Plunger Growl, Cup Mute Section, Glissando FX, Valve Trombone
+- **Trombon + Supersaw:** Trombone + Supersaw, Bass Bone + Saw Wall, Supersaw Only
+- **Eksperimentalni (sa distorzijom):** Experiment 1 - Drone, Experiment 2 - Machine, Experiment 3 - Swarm, Experiment 4 - Tape, Fuzz Lead, Half-Speed Doom, Folded Harmon
+
+Preseti otvaraju sesiju od nule: biraju se iz menija u zaglavlju, a sopstvene čuvaš dugmetom *Save* (fajl `.tromboza`).
+
+## Stanje
+Verzija 1.0.0. Sve funkcije su ugrađene.
+- **Provjereno na Linuxu:** kompajliranje sa g++ i Clangom i svi testovi: intonacija, legato, efekti, preseti, čuvanje sesije, MIDI learn i oba prozora.
+- **Nije provjereno:** build na macOS-u i Windowsu, AU verzija i rad u DAW-u.
+- **Ispravka bez potvrde:** veći stack za `rig_test` na Windowsu (`CMakeLists.txt`). Prvi build na Windowsu treba da je potvrdi.
+- **Nije ugrađeno:** AAX, MPE, sinhronizacija Delay i Stutter vremena sa tempom i jedan glavni Dirt knob po sloju.
+
 ## Struktura
 | Fajl | Šta radi |
 |---|---|
