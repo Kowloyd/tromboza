@@ -77,8 +77,8 @@ Preseti otvaraju sesiju od nule: biraju se iz menija u zaglavlju, a sopstvene č
 ## Stanje
 Verzija 1.0.0. Sve funkcije su ugrađene.
 - **Provjereno na Linuxu:** kompajliranje sa g++ i Clangom i svi testovi: intonacija, legato, efekti, preseti, čuvanje sesije, MIDI learn i oba prozora.
-- **Nije provjereno:** build na macOS-u i Windowsu, AU verzija i rad u DAW-u.
-- **Ispravka bez potvrde:** veći stack za `rig_test` na Windowsu (`CMakeLists.txt`). Prvi build na Windowsu treba da je potvrdi.
+- **Provjereno na Windowsu (GitHub, 23. 12. 2026):** VST3 i Standalone se kompajliraju i svi testovi prolaze.
+- **Nije provjereno:** build na macOS-u, AU verzija i rad u DAW-u.
 - **Nije ugrađeno:** AAX, MPE, sinhronizacija Delay i Stutter vremena sa tempom i jedan glavni Dirt knob po sloju.
 
 ## Struktura
