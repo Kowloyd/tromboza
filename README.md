@@ -71,7 +71,7 @@ Redoslijed: distorzija po sloju, prostorija (Room), Grains, Tape, Wow, Stutter, 
 - **Trombon:** Init Tenor, Alto Classical, Orchestral Tenor, Jazz Lead, Smooth Ballad, Funk Bass Bone, Contrabass Doom, Harmon Wah, Plunger Growl, Cup Mute Section, Glissando FX, Valve Trombone
 - **Trombon + Supersaw:** Trombone + Supersaw, Bass Bone + Saw Wall, Supersaw Only
 - **Eksperimentalni (sa distorzijom):** Experiment 1 - Drone, Experiment 2 - Machine, Experiment 3 - Swarm, Experiment 4 - Tape, Fuzz Lead, Half-Speed Doom, Folded Harmon
-- **Trailer:** BRAAM Trailer. Najbolje zvuči sa oktavom i kvintom u dubokom registru, npr. C1 + C2 + G2.
+- **Trailer:** BRAAM Trailer (malo distorzije) i BRAAM Trailer Dirty (jaka distorzija na oba sloja). Najbolje zvuči sa oktavom i kvintom u dubokom registru, npr. C1 + C2 + G2.
 
 Preseti otvaraju sesiju od nule: biraju se iz menija u zaglavlju, a sopstvene čuvaš dugmetom *Save* (fajl `.tromboza`).
 
